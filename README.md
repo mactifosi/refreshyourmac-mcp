@@ -1,6 +1,6 @@
-# Atzu Storage MCP server
+# Atzuno Safe Data Cleaner MCP server
 
-Atzu Storage (formerly RefreshYourMac) is a Mac storage cleaner that rates everything it finds by
+Atzuno Safe Data Cleaner (formerly RefreshYourMac, then Atzu Storage) is a Mac storage cleaner that rates everything it finds by
 what removing it costs: **Safe to Remove**, **Review**, **Move to Backup** or **Protected**. The
 download edition has a built-in [Model Context Protocol](https://modelcontextprotocol.io) server, so
 an AI assistant such as Claude Code or Codex can ask what is taking space on a Mac and suggest what
@@ -9,18 +9,18 @@ to clean.
 This repository holds the setup instructions. The server is part of the app: there is nothing to
 build or install from here.
 
-- Website and download: https://refreshyourmac.com/claude-code/
+- Website and download: https://www.atzuno.com/claude-code/
 - Server name: `refreshyourmac` · transport: stdio · runs: `/Applications/Atzu.app/Contents/MacOS/RefreshYourMac --mcp`
 
 ## No tool deletes anything
 
 An assistant can already delete files on its own. What it can't know is what each folder costs to
 remove: whether a cache regenerates, whether a build folder holds the only copy of a finished app,
-or whether an SDK version is still used by a project. Atzu Storage knows that, so the work is split:
+or whether an SDK version is still used by a project. Atzuno Safe Data Cleaner knows that, so the work is split:
 
 1. **The assistant reads and suggests.** It sees the scan, the safety level of every category and
    the app's note on every item, and picks items, not whole categories.
-2. **Atzu Storage checks and marks.** `propose_clean` keeps only items the app's own scan found and
+2. **Atzuno Safe Data Cleaner checks and marks.** `propose_clean` keeps only items the app's own scan found and
    marks them in its lists, ticked, beside the app's note on each.
 3. **You decide.** Nothing is cleaned until you press Clean on that list, after the usual
    confirmation. Anything rated Move to Backup or Protected, such as a Photos library, can't be
@@ -46,15 +46,15 @@ Every tool except `propose_clean` only reads.
 ## Requirements
 
 - macOS 15 or later.
-- **Atzu Storage 1.5 or later, the download from [refreshyourmac.com](https://refreshyourmac.com/claude-code/).**
-  The Mac App Store edition (Atzu: Storage Cleaner) has no MCP server: its sandbox lets it see too
-  little of the disk for the answers to be useful.
+- **Atzuno Safe Data Cleaner 1.5 or later, the download from [atzuno.com](https://www.atzuno.com/claude-code/).**
+  The Mac App Store edition has no MCP server: its sandbox lets it see too little of the disk for
+  the answers to be useful.
 - **A licence** to list item names and to clean: $24.99 once, or $14.99 a year with the first 7 days
-  free, or $1.99 a month. No account needed.
+  free. No account needed.
 
 ## Set it up
 
-**The easy way:** open Atzu Storage, then Settings › AI, and switch on Claude Code, the Claude app or
+**The easy way:** open Atzuno Safe Data Cleaner, then Settings › AI, and switch on Claude Code, the Claude app or
 Codex. The app adds itself with the right path, and its **Ask AI** button (under Clean All Safe)
 runs the assistant in the background and shows the answer in the window.
 
@@ -64,7 +64,8 @@ runs the assistant in the background and shows the answer in the window.
 claude mcp add --scope user refreshyourmac -- /Applications/Atzu.app/Contents/MacOS/RefreshYourMac --mcp
 ```
 
-A copy that came as RefreshYourMac and updated itself keeps its old file name:
+The app file is still named Atzu.app. A copy that came as RefreshYourMac and updated itself keeps
+that old file name:
 
 ```sh
 claude mcp add --scope user refreshyourmac -- /Applications/RefreshYourMac.app/Contents/MacOS/RefreshYourMac --mcp
@@ -90,16 +91,16 @@ Step-by-step instructions written for an AI agent are in [llms-install.md](llms-
 
 ## Privacy
 
-Atzu Storage answers the assistant on your Mac and sends nothing over the network itself. The
+Atzuno Safe Data Cleaner answers the assistant on your Mac and sends nothing over the network itself. The
 assistant sends what it reads to its own service, so the file names and paths it asks about reach
 Anthropic (Claude) or OpenAI (Codex) under their terms. Your licence key never does. Details:
-https://refreshyourmac.com/privacy/
+https://www.atzuno.com/privacy/
 
 ## Support
 
-https://refreshyourmac.com/support/
+https://www.atzuno.com/support/
 
-Claude and Claude Code are made by Anthropic; Codex and ChatGPT by OpenAI. Atzu Storage is made by
-Caddora and is not affiliated with either.
+Claude and Claude Code are made by Anthropic; Codex and ChatGPT by OpenAI. Atzuno Safe Data Cleaner is made
+by Caddora and is not affiliated with either.
 
 Made in Ireland by [Caddora](https://caddora.ie).

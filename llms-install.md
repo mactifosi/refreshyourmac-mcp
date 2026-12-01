@@ -17,15 +17,28 @@ is built into the Atzuno Safe Data Cleaner app for macOS; nothing is downloaded 
 
 ## 2. Add the server
 
+Add the server to the client you are running in, not to another one installed on the same Mac. In
+every client the server is named `refreshyourmac`, its command is the executable path from step 1,
+and `--mcp` is its only argument. No environment variables or API keys are needed.
+
 Claude Code:
 
 ```sh
 claude mcp add --scope user refreshyourmac -- <executable path from step 1> --mcp
 ```
 
-Other clients that run local stdio servers: add a server named `refreshyourmac` with the executable
-path from step 1 as the command and `--mcp` as its only argument. No environment variables or API
-keys are needed.
+Cline: add this entry under `mcpServers` in Cline's MCP settings file (`cline_mcp_settings.json`,
+which Cline opens from MCP Servers > Configure), then use the server through Cline's own MCP tools:
+
+```json
+"refreshyourmac": {
+  "command": "<executable path from step 1>",
+  "args": ["--mcp"]
+}
+```
+
+Other clients that run local stdio servers: add the same server, command and argument in that
+client's MCP configuration.
 
 ## 3. Check it works
 

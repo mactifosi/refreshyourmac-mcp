@@ -1,0 +1,15 @@
+#!/bin/sh
+# Starts the MCP server that is built into Atzuno Safe Data Cleaner, the Mac app.
+# The plugin contains no server of its own: this script only runs the installed app with --mcp.
+# The app file is Atzu.app; a copy that updated itself from RefreshYourMac keeps that file name.
+
+if [ -x /Applications/Atzu.app/Contents/MacOS/RefreshYourMac ]; then
+  exec /Applications/Atzu.app/Contents/MacOS/RefreshYourMac --mcp
+fi
+
+if [ -x /Applications/RefreshYourMac.app/Contents/MacOS/RefreshYourMac ]; then
+  exec /Applications/RefreshYourMac.app/Contents/MacOS/RefreshYourMac --mcp
+fi
+
+echo "Atzuno Safe Data Cleaner is not installed in /Applications. Download it from https://www.atzuno.com/claude-code/ and open it once." >&2
+exit 1

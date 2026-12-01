@@ -1,0 +1,15 @@
+{
+  "name": "caddora",
+  "description": "Plugins from Caddora, makers of Atzuno Safe Data Cleaner",
+  "owner": {
+    "name": "Caddora",
+    "email": "hello@caddora.ie"
+  },
+  "plugins": [
+    {
+      "name": "atzuno-safe-data-cleaner",
+      "source": "./atzuno-safe-data-cleaner",
+      "description": "Connects Claude to Atzuno Safe Data Cleaner on your Mac: Claude reads the scan and suggests what is safe to remove; nothing is deleted until you press Clean in the app. Needs the download edition from atzuno.com (not the Mac App Store edition), macOS 15 or later."
+    }
+  ]
+}

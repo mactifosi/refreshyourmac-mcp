@@ -71,6 +71,11 @@ that old file name:
 claude mcp add --scope user refreshyourmac -- /Applications/RefreshYourMac.app/Contents/MacOS/RefreshYourMac --mcp
 ```
 
+**As a Claude Code plugin:** the [atzuno-safe-data-cleaner](atzuno-safe-data-cleaner/) folder is a
+plugin that starts the same server. Install it with
+`/plugin marketplace add mactifosi/refreshyourmac-mcp`, then
+`/plugin install atzuno-safe-data-cleaner@caddora`.
+
 **Other MCP clients** that run local stdio servers can use the same command and argument. Tested
 with Claude Code, the Claude app and Codex; other clients haven't been tested.
 

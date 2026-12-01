@@ -1,0 +1,20 @@
+{
+  "name": "atzuno-safe-data-cleaner",
+  "displayName": "Atzuno Safe Data Cleaner",
+  "version": "1.0.0",
+  "description": "Connects Claude to Atzuno Safe Data Cleaner, the Mac storage cleaner that rates what each file costs to remove. Claude reads the scan and suggests items; nothing is deleted until you press Clean in the app. Needs the download edition from atzuno.com (not the Mac App Store edition), macOS 15 or later.",
+  "author": {
+    "name": "Caddora",
+    "email": "hello@caddora.ie",
+    "url": "https://caddora.ie"
+  },
+  "homepage": "https://www.atzuno.com/claude-code/",
+  "repository": "https://github.com/mactifosi/refreshyourmac-mcp",
+  "license": "MIT",
+  "keywords": ["mac", "macos", "storage", "disk-space", "cleaner", "caches"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.atzuno.com/claude-code/",
+  "supportUrl": "https://www.atzuno.com/support/",
+  "privacyPolicyUrl": "https://www.atzuno.com/privacy/",
+  "termsOfServiceUrl": "https://www.atzuno.com/terms/"
+}

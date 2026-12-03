@@ -1,6 +1,7 @@
 # Atzuno Safe Data Cleaner MCP server
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/mactifosi/refreshyourmac-mcp)
+[![Atzuno Safe Data Cleaner MCP on mcprush](https://mcprush.com/badge/atzuno-safe-data-cleaner-mcp/score.svg)](https://mcprush.com/to/atzuno-safe-data-cleaner-mcp?ref=badge)
 
 Atzuno Safe Data Cleaner (formerly RefreshYourMac, then Atzu Storage) is a Mac storage cleaner that rates everything it finds by
 what removing it costs: **Safe to Remove**, **Review**, **Move to Backup** or **Protected**. The
